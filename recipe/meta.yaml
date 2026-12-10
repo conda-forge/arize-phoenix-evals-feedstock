@@ -1,5 +1,5 @@
 {% set name = "arize-phoenix-evals" %}
-{% set version = "3.10.0" %}
+{% set version = "4.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/arize_phoenix_evals-{{ version }}.tar.gz
-  sha256: 3a2e6601ed82c573299e2ef9b1eb7b29cd570a85c9430f1bdce8355daee0ea42
+  sha256: 0eade341036067a40a7d22c2769786286fdbe4f40f36fe9d00bcfc7067fd14b0
 
 build:
   noarch: python
